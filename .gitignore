@@ -1,0 +1,16 @@
+/.devtools/
+/.venv/
+/.pytest_cache/
+/build/
+/dist/
+/wheelhouse/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.db
+*.db-*
+*.age
+*.log
+*.partial
+vault.bin
+workspace.lock

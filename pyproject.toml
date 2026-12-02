@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "investigation-manager"
+version = "0.1.0.dev1"
+description = "Trợ lý quản lý công tác điều tra ngoại tuyến"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "alembic>=1.16,<2",
+    "argon2-cffi>=23.1,<26",
+    "cryptography>=44,<50",
+    "PySide6-Essentials>=6.8,<6.12",
+    "pyrage>=1.4,<2",
+    "sqlcipher3>=0.6.5,<0.7",
+    "SQLAlchemy>=2.0.40,<2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "PyInstaller>=6.14,<7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-config --strict-markers"
+
